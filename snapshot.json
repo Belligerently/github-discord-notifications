@@ -1162,12 +1162,16 @@
           "skipped"
         ],
         [
+          "15368:gate / gate (${{ matrix.os }})",
+          "skipped"
+        ],
+        [
           "15368:gate / gate (ubuntu-24.04)",
-          "in_progress"
+          "success"
         ],
         [
           "15368:gate / gate (windows-latest)",
-          "in_progress"
+          "success"
         ],
         [
           "15368:gate / lint (${{ matrix.os }})",
