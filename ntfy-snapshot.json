@@ -1138,6 +1138,78 @@
       "title": "Allow centered dialogs to move by their title bars",
       "updated_at": "2026-11-05T13:21:20Z"
     },
+    "https://github.com/storytold/materialcraft/pull/351": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Nightly .app (aarch64, unsigned)",
+          "skipped"
+        ],
+        [
+          "15368:Nightly exe (x86_64, unsigned)",
+          "skipped"
+        ],
+        [
+          "15368:Nightly tar (x86_64, unsigned)",
+          "skipped"
+        ],
+        [
+          "15368:Packaging fixtures (no build)",
+          "skipped"
+        ],
+        [
+          "15368:gate / build (${{ matrix.os }})",
+          "skipped"
+        ],
+        [
+          "15368:gate / gate (ubuntu-24.04)",
+          "in_progress"
+        ],
+        [
+          "15368:gate / gate (windows-latest)",
+          "in_progress"
+        ],
+        [
+          "15368:gate / lint (${{ matrix.os }})",
+          "skipped"
+        ],
+        [
+          "15368:gate / select legs",
+          "skipped"
+        ],
+        [
+          "15368:sonarcloud / Build instrumented test archive",
+          "skipped"
+        ],
+        [
+          "15368:sonarcloud / Plan coverage shards",
+          "success"
+        ],
+        [
+          "15368:sonarcloud / SonarCloud Scan",
+          "success"
+        ],
+        [
+          "15368:sonarcloud / Tests ${{ matrix.shard }}/${{ inputs.shards }}",
+          "skipped"
+        ],
+        [
+          "347564:CodeRabbit",
+          "success"
+        ]
+      ],
+      "comments": 1,
+      "draft": false,
+      "head": "b484b318de6dd4c0a68d9826454938dfac7e3fae",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "open",
+      "status": [],
+      "title": "Isolate the normal-map UI render test from shared worker contention",
+      "updated_at": "2026-11-30T02:46:07Z"
+    },
     "https://github.com/storytold/materialcraft/pull/39": {
       "assignees": [],
       "checks": [
@@ -3749,6 +3821,6 @@
       "updated_at": "2026-11-06T06:54:18Z"
     }
   },
-  "last_successful_check_date": "2026-11-29",
+  "last_successful_check_date": "2026-11-30",
   "version": 1
 }
