@@ -291,6 +291,86 @@
       "title": "Keybinding controls can't be activated with the keyboard",
       "updated_at": "2026-11-10T14:43:13Z"
     },
+    "https://github.com/shanselman/gputaskman/pull/156": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:test (macos-latest, 3.11)",
+          "success"
+        ],
+        [
+          "15368:test (macos-latest, 3.13)",
+          "success"
+        ],
+        [
+          "15368:test (ubuntu-latest, 3.11)",
+          "success"
+        ],
+        [
+          "15368:test (ubuntu-latest, 3.13)",
+          "success"
+        ],
+        [
+          "15368:test (windows-latest, 3.11)",
+          "success"
+        ],
+        [
+          "15368:test (windows-latest, 3.13)",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "bbd5860f32b95ca37e6fa4a204ce0bf397b854bd",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Detect Apple silicon GPUs on Asahi Linux",
+      "updated_at": "2026-12-01T16:48:36Z"
+    },
+    "https://github.com/shanselman/gputaskman/pull/157": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:test (macos-latest, 3.11)",
+          "success"
+        ],
+        [
+          "15368:test (macos-latest, 3.13)",
+          "success"
+        ],
+        [
+          "15368:test (ubuntu-latest, 3.11)",
+          "success"
+        ],
+        [
+          "15368:test (ubuntu-latest, 3.13)",
+          "success"
+        ],
+        [
+          "15368:test (windows-latest, 3.11)",
+          "success"
+        ],
+        [
+          "15368:test (windows-latest, 3.13)",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "970631db02b2f316548213db3e2083253c2fb88b",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "open",
+      "status": [],
+      "title": "Asahi: mapped-memory estimate, max clock, SMC sensors, tidy platform output",
+      "updated_at": "2026-12-01T16:48:22Z"
+    },
     "https://github.com/smallprimitives/byte_batcher/pull/1": {
       "assignees": [],
       "checks": [
