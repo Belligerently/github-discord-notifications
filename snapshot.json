@@ -123,6 +123,337 @@
       "title": "Verify Codecov reporting on a Hematite pull request",
       "updated_at": "2026-12-03T14:37:19Z"
     },
+    "https://github.com/Belligerently/hematite/pull/3": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (actions)",
+          "success"
+        ],
+        [
+          "15368:Analyze (c-cpp)",
+          "success"
+        ],
+        [
+          "15368:Analyze (python)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "15368:Build and test (x86-64 Linux)",
+          "success"
+        ],
+        [
+          "15368:Format and clippy",
+          "success"
+        ],
+        [
+          "15368:Measure Rust test coverage",
+          "success"
+        ],
+        [
+          "15368:Publish CI build",
+          "skipped"
+        ],
+        [
+          "15368:Publish coverage to Codecov",
+          "success"
+        ],
+        [
+          "15368:Review dependency changes",
+          "success"
+        ],
+        [
+          "254:codecov/patch",
+          "success"
+        ],
+        [
+          "347564:CodeRabbit",
+          "cancelled"
+        ],
+        [
+          "57789:CodeQL",
+          "neutral"
+        ]
+      ],
+      "comments": 2,
+      "draft": false,
+      "head": "fac3675b771ed16e1dabff5cbff5d8e61afb912a",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 20,
+      "reviews": [
+        [
+          6179041295,
+          "COMMENTED",
+          "2026-12-03T21:37:04Z"
+        ],
+        [
+          6179226726,
+          "COMMENTED",
+          "2026-12-03T21:51:00Z"
+        ],
+        [
+          6179227002,
+          "COMMENTED",
+          "2026-12-03T21:51:01Z"
+        ],
+        [
+          6179227322,
+          "COMMENTED",
+          "2026-12-03T21:51:03Z"
+        ],
+        [
+          6179227626,
+          "COMMENTED",
+          "2026-12-03T21:51:04Z"
+        ],
+        [
+          6179227938,
+          "COMMENTED",
+          "2026-12-03T21:51:06Z"
+        ],
+        [
+          6179228305,
+          "COMMENTED",
+          "2026-12-03T21:51:08Z"
+        ],
+        [
+          6179228619,
+          "COMMENTED",
+          "2026-12-03T21:51:09Z"
+        ],
+        [
+          6179228985,
+          "COMMENTED",
+          "2026-12-03T21:51:11Z"
+        ],
+        [
+          6179229351,
+          "COMMENTED",
+          "2026-12-03T21:51:13Z"
+        ],
+        [
+          6179337387,
+          "COMMENTED",
+          "2026-12-03T21:59:01Z"
+        ],
+        [
+          6179339887,
+          "COMMENTED",
+          "2026-12-03T21:59:12Z"
+        ]
+      ],
+      "state": "merged",
+      "status": [],
+      "title": "More RetroArch cores, updater tests and Direct3D fixes",
+      "updated_at": "2026-12-03T21:59:12Z"
+    },
+    "https://github.com/Belligerently/hematite/pull/4": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (actions)",
+          "success"
+        ],
+        [
+          "15368:Analyze (c-cpp)",
+          "success"
+        ],
+        [
+          "15368:Analyze (python)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "15368:Build and test (x86-64 Linux)",
+          "success"
+        ],
+        [
+          "15368:Format and clippy",
+          "success"
+        ],
+        [
+          "15368:Measure Rust test coverage",
+          "success"
+        ],
+        [
+          "15368:Publish CI build",
+          "skipped"
+        ],
+        [
+          "15368:Publish coverage to Codecov",
+          "success"
+        ],
+        [
+          "15368:Review dependency changes",
+          "success"
+        ],
+        [
+          "254:codecov/patch",
+          "success"
+        ],
+        [
+          "347564:CodeRabbit",
+          "success"
+        ],
+        [
+          "57789:CodeQL",
+          "success"
+        ]
+      ],
+      "comments": 3,
+      "draft": false,
+      "head": "d677b25d5908952e40999095b2661b2d60ad19e2",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 15,
+      "reviews": [
+        [
+          6179818524,
+          "COMMENTED",
+          "2026-12-03T22:35:45Z"
+        ],
+        [
+          6179831612,
+          "COMMENTED",
+          "2026-12-03T22:36:44Z"
+        ],
+        [
+          6179832010,
+          "COMMENTED",
+          "2026-12-03T22:36:46Z"
+        ],
+        [
+          6179832272,
+          "COMMENTED",
+          "2026-12-03T22:36:48Z"
+        ],
+        [
+          6179832626,
+          "COMMENTED",
+          "2026-12-03T22:36:49Z"
+        ],
+        [
+          6179842782,
+          "COMMENTED",
+          "2026-12-03T22:37:39Z"
+        ],
+        [
+          6179903908,
+          "COMMENTED",
+          "2026-12-03T22:42:26Z"
+        ],
+        [
+          6179937862,
+          "COMMENTED",
+          "2026-12-03T22:44:43Z"
+        ],
+        [
+          6179953362,
+          "COMMENTED",
+          "2026-12-03T22:45:41Z"
+        ],
+        [
+          6180016623,
+          "COMMENTED",
+          "2026-12-03T22:50:15Z"
+        ],
+        [
+          6180048766,
+          "COMMENTED",
+          "2026-12-03T22:52:45Z"
+        ],
+        [
+          6180061664,
+          "COMMENTED",
+          "2026-12-03T22:53:45Z"
+        ],
+        [
+          6180114583,
+          "COMMENTED",
+          "2026-12-03T22:57:32Z"
+        ]
+      ],
+      "state": "merged",
+      "status": [],
+      "title": "Games run at full speed; files opened by handle are closed",
+      "updated_at": "2026-12-03T23:10:24Z"
+    },
+    "https://github.com/Belligerently/hematite/pull/5": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (actions)",
+          "success"
+        ],
+        [
+          "15368:Analyze (c-cpp)",
+          "success"
+        ],
+        [
+          "15368:Analyze (python)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "15368:Build and test (x86-64 Linux)",
+          "success"
+        ],
+        [
+          "15368:Format and clippy",
+          "success"
+        ],
+        [
+          "15368:Measure Rust test coverage",
+          "success"
+        ],
+        [
+          "15368:Publish CI build",
+          "skipped"
+        ],
+        [
+          "15368:Publish coverage to Codecov",
+          "success"
+        ],
+        [
+          "15368:Review dependency changes",
+          "success"
+        ],
+        [
+          "254:codecov/patch",
+          "success"
+        ],
+        [
+          "347564:CodeRabbit",
+          "success"
+        ],
+        [
+          "57789:CodeQL",
+          "success"
+        ]
+      ],
+      "comments": 2,
+      "draft": false,
+      "head": "aff612deebf48fc4016e09d31b3714ad9d72d969",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "README: screenshots of games running in RetroArch's cores",
+      "updated_at": "2026-12-04T00:29:21Z"
+    },
     "https://github.com/SpecMatrix-App/SpecMatrix/pull/1": {
       "assignees": [],
       "checks": [],
@@ -3960,15 +4291,17 @@
       "updated_at": "2025-06-18T03:43:06Z"
     },
     "https://github.com/yapfast/yapfast/issues/42": {
-      "assignees": [],
+      "assignees": [
+        "troubleShooter239"
+      ],
       "comments": 3,
       "kind": "Issue",
       "labels": [],
       "state": "open",
       "title": "MacOS Support",
-      "updated_at": "2026-11-06T06:54:18Z"
+      "updated_at": "2026-12-03T19:31:44Z"
     }
   },
-  "last_successful_check_date": "2026-12-03",
+  "last_successful_check_date": "2026-12-04",
   "version": 1
 }
