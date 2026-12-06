@@ -454,6 +454,21 @@
       "title": "README: screenshots of games running in RetroArch's cores",
       "updated_at": "2026-12-04T00:29:21Z"
     },
+    "https://github.com/Blacklarch/loam/pull/1": {
+      "assignees": [],
+      "checks": [],
+      "comments": 0,
+      "draft": false,
+      "head": "99d38904c35a5ba6c25efbe057e6dc1cf7e5fc0f",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Add Loam tool activator and Android terminal tools",
+      "updated_at": "2026-12-06T06:18:43Z"
+    },
     "https://github.com/Blacklarch/vireo/pull/1": {
       "assignees": [],
       "checks": [
@@ -493,6 +508,26 @@
       "status": [],
       "title": "Add minified release build with external signing",
       "updated_at": "2026-12-05T22:45:19Z"
+    },
+    "https://github.com/Blacklarch/vireo/pull/3": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:debug",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "83d6d9135597e30f7d3cae51d7ec6ac244bc1fca",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Ship Bash through Loam and harden privacy, keyboard and settings",
+      "updated_at": "2026-12-06T06:25:08Z"
     },
     "https://github.com/SpecMatrix-App/SpecMatrix/pull/1": {
       "assignees": [],
