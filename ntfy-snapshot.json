@@ -4319,7 +4319,7 @@
       "state": "merged",
       "status": [],
       "title": "fix(cli): reject empty setting names in assignments",
-      "updated_at": "2026-11-21T07:24:55Z"
+      "updated_at": "2026-12-06T02:44:13Z"
     },
     "https://github.com/voxa-org/Voxa/issues/40": {
       "assignees": [],
@@ -4344,6 +4344,6 @@
       "updated_at": "2026-12-05T03:08:39Z"
     }
   },
-  "last_successful_check_date": "2026-12-05",
+  "last_successful_check_date": "2026-12-06",
   "version": 1
 }
