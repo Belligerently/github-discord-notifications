@@ -484,6 +484,26 @@
       "title": "Stage optional tool splits for Vireo",
       "updated_at": "2026-12-06T19:08:34Z"
     },
+    "https://github.com/Blacklarch/loam/pull/3": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:rust",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "72135ba6c8293d8afe5528d168c840a621f94073",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Build Git and Neovim for Vireo, stage every tool, add CI",
+      "updated_at": "2026-12-07T00:06:47Z"
+    },
     "https://github.com/Blacklarch/vireo/pull/1": {
       "assignees": [],
       "checks": [
@@ -564,6 +584,26 @@
       "title": "Add Settings \u203a Tools to install optional tools as splits",
       "updated_at": "2026-12-06T19:08:37Z"
     },
+    "https://github.com/Blacklarch/vireo/pull/5": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:debug",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "4e1be1323be51f929863bb4d78854f6ea2dfc746",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Offer every Loam tool in Settings \u203a Tools",
+      "updated_at": "2026-12-07T00:06:50Z"
+    },
     "https://github.com/SpecMatrix-App/SpecMatrix/pull/1": {
       "assignees": [],
       "checks": [],
@@ -598,6 +638,21 @@
       "status": [],
       "title": "Update README.md",
       "updated_at": "2026-10-18T01:50:55Z"
+    },
+    "https://github.com/TeamAuroraOS/AuroraOS/pull/56": {
+      "assignees": [],
+      "checks": [],
+      "comments": 0,
+      "draft": false,
+      "head": "c9396b31998e8b2f685a0e0d8245d684a6f5f8d3",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "open",
+      "status": [],
+      "title": "Document AuroraOS boot options",
+      "updated_at": "2026-12-07T00:48:57Z"
     },
     "https://github.com/filippocalippo/StykAnimate-App/issues/14": {
       "assignees": [],
@@ -4414,6 +4469,6 @@
       "updated_at": "2026-12-05T03:08:39Z"
     }
   },
-  "last_successful_check_date": "2026-12-06",
+  "last_successful_check_date": "2026-12-07",
   "version": 1
 }
