@@ -639,6 +639,15 @@
       "title": "Update README.md",
       "updated_at": "2026-10-18T01:50:55Z"
     },
+    "https://github.com/TeamAuroraOS/AuroraOS/issues/58": {
+      "assignees": [],
+      "comments": 0,
+      "kind": "Issue",
+      "labels": [],
+      "state": "closed",
+      "title": "Wi-Fi: frames over 512 bytes are never sent (TCP segments with more than ~442 bytes of data are lost)",
+      "updated_at": "2026-12-08T03:54:50Z"
+    },
     "https://github.com/TeamAuroraOS/AuroraOS/pull/56": {
       "assignees": [],
       "checks": [],
@@ -653,6 +662,25 @@
       "status": [],
       "title": "Document AuroraOS boot options",
       "updated_at": "2026-12-07T02:48:14Z"
+    },
+    "https://github.com/TeamAuroraOS/AuroraOS/pull/59": {
+      "assignees": [],
+      "checks": [],
+      "comments": 0,
+      "draft": false,
+      "head": "2e94e534569fcbff2d93d855cf1e7a19b13ae3e9",
+      "kind": "PR",
+      "labels": [
+        "Accepted",
+        "bug",
+        "enhancement"
+      ],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Send Wi-Fi frames over 512 bytes as several byte-mode writes",
+      "updated_at": "2026-12-08T03:54:48Z"
     },
     "https://github.com/filippocalippo/StykAnimate-App/issues/14": {
       "assignees": [],
