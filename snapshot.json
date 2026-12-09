@@ -504,6 +504,146 @@
       "title": "Build Git and Neovim for Vireo, stage every tool, add CI",
       "updated_at": "2026-12-07T00:06:47Z"
     },
+    "https://github.com/Blacklarch/lutrino/pull/3": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (javascript-typescript)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "57789:CodeQL",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "55f6703990a46f563ea8f7b3402631aa73bc412f",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Anchor GitHub icon URL matching",
+      "updated_at": "2026-12-09T01:13:54Z"
+    },
+    "https://github.com/Blacklarch/lutrino/pull/4": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (javascript-typescript)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "57789:CodeQL",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "e2589bcfe38f96529233df8e842e11c0a22d3657",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Document building Lutrino on macOS",
+      "updated_at": "2026-12-09T01:13:56Z"
+    },
+    "https://github.com/Blacklarch/lutrino/pull/5": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (javascript-typescript)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "57789:CodeQL",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "f3e905ce7a9accb0af16668cda9443a258d14dc8",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Install signed Lutrino updates automatically on macOS",
+      "updated_at": "2026-12-09T01:13:58Z"
+    },
+    "https://github.com/Blacklarch/lutrino/pull/6": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (javascript-typescript)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "57789:CodeQL",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "ba52b73d406e64dc691560a539fa655d79398b97",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Lutrino v0.1.1 automatic update setting",
+      "updated_at": "2026-12-09T01:21:10Z"
+    },
+    "https://github.com/Blacklarch/lutrino/pull/7": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (javascript-typescript)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "57789:CodeQL",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "ac204df654642541eee603b3cc61fcfd220af1f8",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Document Lutrino\u2019s current features and support",
+      "updated_at": "2026-12-09T01:43:44Z"
+    },
     "https://github.com/Blacklarch/vireo/pull/1": {
       "assignees": [],
       "checks": [
@@ -4515,6 +4655,6 @@
       "updated_at": "2026-12-05T03:08:39Z"
     }
   },
-  "last_successful_check_date": "2026-12-08",
+  "last_successful_check_date": "2026-12-09",
   "version": 1
 }
