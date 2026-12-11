@@ -644,6 +644,34 @@
       "title": "Document Lutrino\u2019s current features and support",
       "updated_at": "2026-12-09T01:43:44Z"
     },
+    "https://github.com/Blacklarch/lutrino/pull/9": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (javascript-typescript)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "57789:CodeQL",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "6109f43452e579d223384eaf1b3b55611fd42120",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Lutrino 0.1.2: window placement, GitHub checks and rate limits",
+      "updated_at": "2026-12-10T13:09:40Z"
+    },
     "https://github.com/Blacklarch/vireo/pull/1": {
       "assignees": [],
       "checks": [
@@ -4655,6 +4683,6 @@
       "updated_at": "2026-12-05T03:08:39Z"
     }
   },
-  "last_successful_check_date": "2026-12-10",
+  "last_successful_check_date": "2026-12-11",
   "version": 1
 }
