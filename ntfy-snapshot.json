@@ -504,6 +504,62 @@
       "title": "Build Git and Neovim for Vireo, stage every tool, add CI",
       "updated_at": "2026-12-07T00:06:47Z"
     },
+    "https://github.com/Blacklarch/lutrino/pull/10": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (javascript-typescript)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "57789:CodeQL",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "63ff391bd3a09ac9c82be575891bafb518a36a5d",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Keep the GitHub token out of curl's command-line arguments",
+      "updated_at": "2026-12-11T14:50:02Z"
+    },
+    "https://github.com/Blacklarch/lutrino/pull/11": {
+      "assignees": [],
+      "checks": [
+        [
+          "15368:Analyze (javascript-typescript)",
+          "success"
+        ],
+        [
+          "15368:Analyze (rust)",
+          "success"
+        ],
+        [
+          "57789:CodeQL",
+          "success"
+        ]
+      ],
+      "comments": 0,
+      "draft": false,
+      "head": "fe77e7ef9f442c6a3c45c30a844d59943e96a982",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "Lutrino 0.1.3",
+      "updated_at": "2026-12-11T15:06:20Z"
+    },
     "https://github.com/Blacklarch/lutrino/pull/3": {
       "assignees": [],
       "checks": [
