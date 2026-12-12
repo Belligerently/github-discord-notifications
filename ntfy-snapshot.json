@@ -906,6 +906,21 @@
       "title": "Send Wi-Fi frames over 512 bytes as several byte-mode writes",
       "updated_at": "2026-12-08T03:54:48Z"
     },
+    "https://github.com/TeamAuroraOS/AuroraOS/pull/62": {
+      "assignees": [],
+      "checks": [],
+      "comments": 0,
+      "draft": false,
+      "head": "ecac7e6409861621e635f8fd67d74467fae26d65",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 0,
+      "reviews": [],
+      "state": "merged",
+      "status": [],
+      "title": "SDK docs: writing apps in Rust with aurora-rs",
+      "updated_at": "2026-12-12T05:06:21Z"
+    },
     "https://github.com/filippocalippo/StykAnimate-App/issues/14": {
       "assignees": [],
       "comments": 1,
@@ -2651,6 +2666,32 @@
       "status": [],
       "title": "Reject colliding filenames before exporting maps",
       "updated_at": "2026-11-05T19:02:04Z"
+    },
+    "https://github.com/sunbird-tools/sunbird/pull/652": {
+      "assignees": [],
+      "checks": [
+        [
+          "347564:CodeRabbit",
+          "success"
+        ]
+      ],
+      "comments": 1,
+      "draft": false,
+      "head": "743c8a0542cfdd98d757ab4f24e6062563a8c944",
+      "kind": "PR",
+      "labels": [],
+      "review_comments": 3,
+      "reviews": [
+        [
+          6310608270,
+          "COMMENTED",
+          "2026-12-12T04:25:48Z"
+        ]
+      ],
+      "state": "open",
+      "status": [],
+      "title": "plugins: add friends-since",
+      "updated_at": "2026-12-12T04:25:53Z"
     },
     "https://github.com/thaw-app/Thaw/issues/1384": {
       "assignees": [],
@@ -4739,6 +4780,6 @@
       "updated_at": "2026-12-05T03:08:39Z"
     }
   },
-  "last_successful_check_date": "2026-12-11",
+  "last_successful_check_date": "2026-12-12",
   "version": 1
 }
