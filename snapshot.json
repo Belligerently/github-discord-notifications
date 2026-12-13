@@ -2675,23 +2675,58 @@
           "success"
         ]
       ],
-      "comments": 1,
+      "comments": 3,
       "draft": false,
-      "head": "743c8a0542cfdd98d757ab4f24e6062563a8c944",
+      "head": "2cf3e5a933a00cbf50929dbe560363c79ca1668a",
       "kind": "PR",
       "labels": [],
-      "review_comments": 3,
+      "review_comments": 10,
       "reviews": [
         [
           6310608270,
           "COMMENTED",
           "2026-12-12T04:25:48Z"
+        ],
+        [
+          6313667098,
+          "COMMENTED",
+          "2026-12-12T15:26:09Z"
+        ],
+        [
+          6313667266,
+          "COMMENTED",
+          "2026-12-12T15:26:10Z"
+        ],
+        [
+          6313667405,
+          "COMMENTED",
+          "2026-12-12T15:26:11Z"
+        ],
+        [
+          6313780780,
+          "COMMENTED",
+          "2026-12-12T15:40:37Z"
+        ],
+        [
+          6314733772,
+          "COMMENTED",
+          "2026-12-12T18:46:53Z"
+        ],
+        [
+          6314780537,
+          "COMMENTED",
+          "2026-12-12T18:57:52Z"
+        ],
+        [
+          6314788075,
+          "COMMENTED",
+          "2026-12-12T18:59:31Z"
         ]
       ],
       "state": "open",
       "status": [],
       "title": "plugins: add friends-since",
-      "updated_at": "2026-12-12T04:25:53Z"
+      "updated_at": "2026-12-12T19:16:03Z"
     },
     "https://github.com/thaw-app/Thaw/issues/1384": {
       "assignees": [],
@@ -4780,6 +4815,6 @@
       "updated_at": "2026-12-05T03:08:39Z"
     }
   },
-  "last_successful_check_date": "2026-12-12",
+  "last_successful_check_date": "2026-12-13",
   "version": 1
 }
