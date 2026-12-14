@@ -2675,7 +2675,7 @@
           "success"
         ]
       ],
-      "comments": 3,
+      "comments": 4,
       "draft": false,
       "head": "2cf3e5a933a00cbf50929dbe560363c79ca1668a",
       "kind": "PR",
@@ -2726,7 +2726,7 @@
       "state": "open",
       "status": [],
       "title": "plugins: add friends-since",
-      "updated_at": "2026-12-12T19:16:03Z"
+      "updated_at": "2026-12-13T20:23:24Z"
     },
     "https://github.com/sunbird-tools/sunbird/pull/698": {
       "assignees": [],
@@ -2746,7 +2746,7 @@
       "state": "open",
       "status": [],
       "title": "text-replace: allow link rewrites to external hosts",
-      "updated_at": "2026-12-13T05:32:16Z"
+      "updated_at": "2026-12-13T20:23:24Z"
     },
     "https://github.com/thaw-app/Thaw/issues/1384": {
       "assignees": [],
@@ -4835,6 +4835,6 @@
       "updated_at": "2026-12-05T03:08:39Z"
     }
   },
-  "last_successful_check_date": "2026-12-13",
+  "last_successful_check_date": "2026-12-14",
   "version": 1
 }
