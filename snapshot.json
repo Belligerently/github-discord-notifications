@@ -2734,19 +2734,161 @@
         [
           "347564:CodeRabbit",
           "success"
+        ],
+        [
+          "6111841:circus",
+          "success"
+        ],
+        [
+          "6111841:circus / aarch64-linux.clippy-host",
+          "success"
+        ],
+        [
+          "6111841:circus / aarch64-linux.test",
+          "success"
+        ],
+        [
+          "6111841:circus / clippy-arm64",
+          "success"
+        ],
+        [
+          "6111841:circus / clippy-armv7",
+          "success"
+        ],
+        [
+          "6111841:circus / ios-loader",
+          "queued"
+        ],
+        [
+          "6111841:circus / ios-sim-loader",
+          "success"
+        ],
+        [
+          "6111841:circus / live-linux-x86_64",
+          "success"
+        ],
+        [
+          "6111841:circus / live-windows-x86_64",
+          "success"
+        ],
+        [
+          "6111841:circus / locators-android-arm64_v8a",
+          "success"
+        ],
+        [
+          "6111841:circus / locators-android-armeabi_v7a",
+          "success"
+        ],
+        [
+          "6111841:circus / locators-linux-aarch64",
+          "success"
+        ],
+        [
+          "6111841:circus / locators-linux-x86_64",
+          "queued"
+        ],
+        [
+          "6111841:circus / locators-macos-aarch64",
+          "queued"
+        ],
+        [
+          "6111841:circus / locators-macos-x86_64",
+          "queued"
+        ],
+        [
+          "6111841:circus / locators-windows-aarch64",
+          "queued"
+        ],
+        [
+          "6111841:circus / locators-windows-x86_64",
+          "queued"
+        ],
+        [
+          "6111841:circus / macos",
+          "queued"
+        ],
+        [
+          "6111841:circus / macos-x86_64-loader",
+          "queued"
+        ],
+        [
+          "6111841:circus / plugin-tests",
+          "success"
+        ],
+        [
+          "6111841:circus / plugins-android",
+          "success"
+        ],
+        [
+          "6111841:circus / plugins-linux-aarch64",
+          "success"
+        ],
+        [
+          "6111841:circus / plugins-linux-x86_64",
+          "success"
+        ],
+        [
+          "6111841:circus / plugins-macos-aarch64",
+          "success"
+        ],
+        [
+          "6111841:circus / plugins-macos-x86_64",
+          "success"
+        ],
+        [
+          "6111841:circus / plugins-tsc",
+          "success"
+        ],
+        [
+          "6111841:circus / plugins-windows-aarch64",
+          "success"
+        ],
+        [
+          "6111841:circus / plugins-windows-x86_64",
+          "success"
+        ],
+        [
+          "6111841:circus / windows-build",
+          "success"
+        ],
+        [
+          "6111841:circus / windows-clippy",
+          "success"
+        ],
+        [
+          "6111841:circus / windows-harness",
+          "success"
+        ],
+        [
+          "6111841:circus / windows-test",
+          "queued"
+        ],
+        [
+          "6111841:circus / x86_64-linux.clippy-host",
+          "success"
+        ],
+        [
+          "6111841:circus / x86_64-linux.test",
+          "success"
         ]
       ],
-      "comments": 7,
+      "comments": 9,
       "draft": false,
       "head": "f5e3cf56927b9f4b5d7527ea1bda414a299a6501",
       "kind": "PR",
       "labels": [],
       "review_comments": 0,
-      "reviews": [],
-      "state": "open",
+      "reviews": [
+        [
+          6334832640,
+          "APPROVED",
+          "2026-12-14T16:29:26Z"
+        ]
+      ],
+      "state": "closed",
       "status": [],
       "title": "text-replace: allow link rewrites to external hosts",
-      "updated_at": "2026-12-13T20:23:24Z"
+      "updated_at": "2026-12-14T16:48:48Z"
     },
     "https://github.com/thaw-app/Thaw/issues/1384": {
       "assignees": [],
@@ -4835,6 +4977,6 @@
       "updated_at": "2026-12-05T03:08:39Z"
     }
   },
-  "last_successful_check_date": "2026-12-14",
+  "last_successful_check_date": "2026-12-15",
   "version": 1
 }
