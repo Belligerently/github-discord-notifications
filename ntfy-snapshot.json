@@ -2743,10 +2743,10 @@
           "2026-12-12T18:59:31Z"
         ]
       ],
-      "state": "open",
+      "state": "closed",
       "status": [],
       "title": "plugins: add friends-since",
-      "updated_at": "2026-12-13T20:23:24Z"
+      "updated_at": "2026-12-16T18:11:56Z"
     },
     "https://github.com/sunbird-tools/sunbird/pull/698": {
       "assignees": [],
