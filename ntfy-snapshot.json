@@ -4987,16 +4987,16 @@
       "assignees": [
         "troubleShooter239"
       ],
-      "comments": 4,
+      "comments": 5,
       "kind": "Issue",
       "labels": [
         "enhancement"
       ],
       "state": "open",
       "title": "MacOS Support",
-      "updated_at": "2026-12-05T03:08:39Z"
+      "updated_at": "2026-12-30T00:10:37Z"
     }
   },
-  "last_successful_check_date": "2026-12-29",
+  "last_successful_check_date": "2026-12-30",
   "version": 1
 }
